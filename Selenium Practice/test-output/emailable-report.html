@@ -8,18 +8,23 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">All Test Suite</th></tr>
-<tr><td><a href="#t0">D:/Veeva Training/Selenium Practice</a></td><td class="num">8</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">8,018</td><td></td><td></td></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">1</td><td class="num attn">2</td><td class="num">0</td><td class="num attn">1</td><td class="num">667</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">All Test Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">D:/Veeva Training/Selenium Practice &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">TestNG.FirstTestCase</td><td><a href="#m0">addData</a></td><td rowspan="1">1797499975581</td><td rowspan="1">489</td></tr><tr class="passedeven"><td><a href="#m1">login</a></td><td rowspan="1">1797499976075</td><td rowspan="1">2039</td></tr><tr class="passedeven"><td><a href="#m2">logout</a></td><td rowspan="1">1797499978118</td><td rowspan="1">1280</td></tr><tr class="passedeven"><td><a href="#m3">open</a></td><td rowspan="1">1797499971472</td><td rowspan="1">4099</td></tr><tr class="passedodd"><td rowspan="4">TestNG.SecondTestCase</td><td><a href="#m4">addData</a></td><td rowspan="1">1797499979405</td><td rowspan="1">2</td></tr><tr class="passedodd"><td><a href="#m5">closeApp</a></td><td rowspan="1">1797499979416</td><td rowspan="1">2</td></tr><tr class="passedodd"><td><a href="#m6">login</a></td><td rowspan="1">1797499979409</td><td rowspan="1">2</td></tr><tr class="passedodd"><td><a href="#m7">open</a></td><td rowspan="1">1797499979401</td><td rowspan="1">2</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">TestNG.SecondTestCase</td><td><a href="#m0">login</a></td><td rowspan="1">1797674749752</td><td rowspan="1">3</td></tr><tr><th colspan="4">Test &#8212; skipped</th></tr><tr class="skippedeven"><td rowspan="2">TestNG.SecondTestCase</td><td><a href="#m1">addData</a></td><td rowspan="1">1797674749772</td><td rowspan="1">0</td></tr><tr class="skippedeven"><td><a href="#m2">closeApp</a></td><td rowspan="1">1797674749781</td><td rowspan="1">0</td></tr><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">TestNG.SecondTestCase</td><td><a href="#m3">open</a></td><td rowspan="1">1797674749692</td><td rowspan="1">27</td></tr></tbody>
 </table>
-<h2>D:/Veeva Training/Selenium Practice</h2><h3 id="m0">TestNG.FirstTestCase#addData</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">TestNG.FirstTestCase#login</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">TestNG.FirstTestCase#logout</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">TestNG.FirstTestCase#open</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m4">TestNG.SecondTestCase#addData</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m5">TestNG.SecondTestCase#closeApp</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m6">TestNG.SecondTestCase#login</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m7">TestNG.SecondTestCase#open</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test</h2><h3 id="m0">TestNG.SecondTestCase#login</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: null
+	at TestNG.SecondTestCase.login(SecondTestCase.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 27 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">TestNG.SecondTestCase#addData</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.Throwable: Method TestNG.SecondTestCase.addData() on instance TestNG.SecondTestCase@1700915 depends on not successfully finished methods 
+[TestNG.SecondTestCase.login() on instance TestNG.SecondTestCase@1700915]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">TestNG.SecondTestCase#closeApp</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.Throwable: Method TestNG.SecondTestCase.closeApp() on instance TestNG.SecondTestCase@1700915 depends on not successfully finished methods 
+[TestNG.SecondTestCase.login() on instance TestNG.SecondTestCase@1700915]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">TestNG.SecondTestCase#open</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>
